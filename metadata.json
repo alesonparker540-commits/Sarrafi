@@ -1,0 +1,5 @@
+{
+  "name": "Sarrafi Accounting System",
+  "description": "A comprehensive accounting and remittance management system designed for Afghan exchange offices. It includes customer management (KYC), currency exchange operations, Hawala management, cashbox tracking, full accounting, and advanced reporting.",
+  "requestFramePermissions": []
+}
